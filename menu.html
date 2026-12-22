@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="menu-page">
+  <main class="menu">
+    <header class="menu-header">
+      <p class="eyebrow">Game room</p>
+      <h1>Choose a game</h1>
+      <p class="menu-intro">Pick a game below to start playing.</p>
+    </header>
+
+    <section class="game-list" aria-label="Available games">
+      <article class="game-card">
+        <div class="game-icon" aria-hidden="true">🐹</div>
+        <div class="game-details">
+          <h2>Whack-a-Mole</h2>
+          <p>Hit as many moles as you can before time runs out.</p>
+          <a class="button-link" href="game.html">Play Whack-a-Mole</a>
+        </div>
+      </article>
+    </section>
+
+    <button class="exit-button" id="exitBtn" type="button">Exit</button>
+    <p class="exit-message" id="exitMessage" role="status" hidden>
+      This tab cannot be closed automatically. You can close it to exit.
+    </p>
+  </main>
+  <script>
+    document.getElementById('exitBtn').addEventListener('click', () => {
+      window.close();
+      if (!window.closed) {
+        document.getElementById('exitMessage').hidden = false;
+      }
+    });
+  </script>
+</body>
+</html>
